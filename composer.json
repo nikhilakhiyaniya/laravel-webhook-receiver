@@ -1,0 +1,48 @@
+{
+    "name": "nikhilakhiyaniya/laravel-webhook-receiver",
+    "description": "Multi-provider incoming webhook signature verification, replay-attack guard, and idempotent dispatcher for Laravel.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "laravel",
+        "webhook",
+        "hmac",
+        "stripe",
+        "github",
+        "security"
+    ],
+    "authors": [
+        {
+            "name": "Nikhil Akhiyaniya",
+            "email": "nikhilakhiyaniya@gmail.com"
+        }
+    ],
+    "require": {
+        "php": "^8.2"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5|^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "NikhilAkhiyaniya\\WebhookReceiver\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "NikhilAkhiyaniya\\WebhookReceiver\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "NikhilAkhiyaniya\\WebhookReceiver\\WebhookReceiverServiceProvider"
+            ]
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
